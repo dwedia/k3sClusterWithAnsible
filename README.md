@@ -1,3 +1,3 @@
-# k3sClusterWithAnsible
+# THIS IS VERY MUCH UNTESTED WORK IN PROGRESS!
 
-Ansible playbooks and roles for setting up a k3s cluster
+# Kubernetes k3s cluster setup.
