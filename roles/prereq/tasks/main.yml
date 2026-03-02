@@ -1,7 +1,1 @@
 ---
-- name: Set SELinux to permissive mode if present.
-  ansible.posix.selinux:
-    state: disabled
-  when:
-    - ansible_facts['os_family'] == "RedHat"
-    
