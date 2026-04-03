@@ -1,3 +1,3 @@
-# THIS IS VERY MUCH UNTESTED WORK IN PROGRESS!
+# THIS REPO HAS MOVED TO CODEBERG
 
-# Kubernetes k3s cluster setup.
+URL: https://codeberg.org/dragonflight/k3sClusterWithAnsible
